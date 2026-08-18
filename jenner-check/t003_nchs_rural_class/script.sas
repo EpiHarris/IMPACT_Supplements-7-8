@@ -8,6 +8,21 @@
    05_kc_rurals.sas -- against a small synthetic table of county-level
    records already carrying an NCHS code_2013 value. */
 
+data have;
+    length county $5 state $2;
+    input county $ state $ code_2013;
+    datalines;
+10001 DE 2
+10003 DE 4
+24001 MD 1
+24003 MD 6
+36001 NY 1
+36005 NY 5
+42001 PA 3
+42003 PA 6
+;
+run;
+
 data classified;
     set have;
     length class $25;
