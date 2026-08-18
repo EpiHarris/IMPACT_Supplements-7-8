@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T13:58:56Z",
+  "_captured_run_id": "r_ff159691e30f42bc85015bc1103e4861",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table percentages_dose_1 created.",
+    "NOTE: Table percentages_booster created.",
+    "NOTE: Table pct_overall created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

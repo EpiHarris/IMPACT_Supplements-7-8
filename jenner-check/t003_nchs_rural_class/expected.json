@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T14:03:34Z",
+  "_captured_run_id": "r_6e004f02bf6f4708a42dcdabc8fc1ced",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA classified",
+    "NOTE: Wrote classified (8 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

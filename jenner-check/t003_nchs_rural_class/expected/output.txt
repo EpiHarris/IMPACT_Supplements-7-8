@@ -1,0 +1,23 @@
+                                                   The FREQ Procedure
+
+                                                 Cumulative    Cumulative
+class                  Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+Large central metro            2     25.00            2        25.00
+Large fringe metro             1     12.50            3        37.50
+Medium metro                   1     12.50            4        50.00
+Micropolitan                   1     12.50            5        62.50
+Non-core                       2     25.00            7        87.50
+Small metro                    1     12.50            8       100.00
+
+  Obs                class  county  state  code_2013
+-----  -------------------  ------  -----  ---------
+    1  Large fringe metro   10001   DE             2
+    2  Small metro          10003   DE             4
+    3  Large central metro  24001   MD             1
+    4  Non-core             24003   MD             6
+    5  Large central metro  36001   NY             1
+    6  Micropolitan         36005   NY             5
+    7  Medium metro         42001   PA             3
+    8  Non-core             42003   PA             6
+

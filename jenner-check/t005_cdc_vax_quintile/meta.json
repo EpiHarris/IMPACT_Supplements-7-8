@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cdc_vax_quintile",
+  "source_file": "County-level variation in mRNA vaccines/07_total_cdc_vax.sas",
+  "source_blob_sha": "09179fef105d7755660e931313ba6b6a685d1a64",
+  "source_commit": "cdca4adc89db05dcacfdca42cf0459338c29ebeb",
+  "notes": "Kept the PROC UNIVARIATE percentile step and the resulting 3-tier coverage-band classification (pct_cdc <=.20 / .20-.50 / >.50) exactly as written, run against an 8-row synthetic county-level Medicare-vs-CDC vaccination-penetration table. The original joins a restricted CMS Medicare claims summary against the CDC's public COVID-19 County-level vaccination dataset upstream of this step; that join isn't reproduced here."
+}

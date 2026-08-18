@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pct_bucket_map",
+  "source_file": "County-level variation in mRNA vaccines/generic_map_code.sas",
+  "source_blob_sha": "f12baeb6ed2572ef784fd71c600ff1e8eedcbcc5",
+  "source_commit": "cdca4adc89db05dcacfdca42cf0459338c29ebeb",
+  "notes": "generic_map_code.sas buckets counties into 8 tiers by Moderna/Pfizer dose-1 uptake and builds an HTML tooltip string, then joins mapsgfk.us_counties (SAS/GRAPH map library, not present on Jenner) for a choropleth. Kept the pct_bucket classification + my_html construction against 7 synthetic county rows spanning all bucket branches; dropped the mapsgfk join and PROC GMAP/GPROJECT rendering (SAS/GRAPH output, out of scope for this bundle)."
+}

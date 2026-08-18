@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_nchs_rural_class",
+  "source_file": "County-level variation in mRNA vaccines/05_kc_rurals.sas",
+  "source_blob_sha": "ddcae79569a234563eccb72c52b3660fd683fa41",
+  "source_commit": "cdca4adc89db05dcacfdca42cf0459338c29ebeb",
+  "notes": "05_kc_rurals.sas hash-joins county vaccination percentages against the NCHS 2013 Urban-Rural Classification Scheme, then maps the numeric code_2013 to its six-level label. The upstream hash join depends on a restricted CMS Medicare claims stack not present in this repo, so this bundle keeps just the code_2013-to-label mapping against 8 synthetic county rows covering all six NCHS classes. The mock data is inlined directly in script.sas (rather than autoexec.sas, as in the other bundles) so this one script is runnable standalone against /v1/quick."
+}
