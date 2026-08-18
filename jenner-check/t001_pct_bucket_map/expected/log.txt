@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA have
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote have (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA want
+
+
+NOTE: Read 7 rows from have.
+NOTE: Wrote want (7 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=want
+
+NOTE: PROC PRINT completed: 7 observations printed, 5 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_age_region_bucket",
+  "source_file": "County-level variation in mRNA vaccines/03_kc_stack_and_sum.sas",
+  "source_blob_sha": "6c04bc312e3d8e0c1b75d5a2c4e512c7bc0edd6e",
+  "source_commit": "cdca4adc89db05dcacfdca42cf0459338c29ebeb",
+  "notes": "Kept the age-category (7 bands, <66 through 90+) and Census-region (Northeast/Midwest/South/West/territories, with territory rows dropped) derivation from the %stacking macro's `stacks` branch, run against an 8-row synthetic beneficiary table with age_dose_1/age_booster and f_state_final/b_state_final. Verified the territory-drop rule (region=4) removes the Puerto Rico row and every other bucket boundary is hit at least once."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_stack_sum_sql",
+  "source_file": "County-level variation in mRNA vaccines/03_kc_stack_and_sum.sas",
+  "source_blob_sha": "6c04bc312e3d8e0c1b75d5a2c4e512c7bc0edd6e",
+  "source_commit": "cdca4adc89db05dcacfdca42cf0459338c29ebeb",
+  "notes": "Kept the %stacking macro's `summs` branch: three PROC SQL steps computing per-county/state Pfizer and Moderna dose-1/booster percentages via correlated subqueries plus a full-join summary. Ran against a 10-row synthetic beneficiary table with the same key columns (bid_cwb_5, county/state for dose_1 and booster, manufacturer, in-study flags). Note: the original pct_overall query's third SELECT referenced a bare `state_booster` in one coalesce() branch (missing the `y.` table qualifier) -- this bundle qualifies it as `y.state_booster` since that's clearly the intended column."
+}

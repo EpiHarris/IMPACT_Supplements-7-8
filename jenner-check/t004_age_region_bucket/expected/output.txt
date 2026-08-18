@@ -1,0 +1,31 @@
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+age_cat_dose_1    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+0                         2     28.57            2        28.57
+1                         1     14.29            3        42.86
+2                         1     14.29            4        57.14
+3                         1     14.29            5        71.43
+4                         1     14.29            6        85.71
+5                         1     14.29            7       100.00
+
+                                           Cumulative    Cumulative
+region_dose_1    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+.                        1     14.29            1        14.29
+0                        2     28.57            3        42.86
+1                        1     14.29            4        57.14
+2                        1     14.29            5        71.43
+3                        2     28.57            7       100.00
+
+  Obs  bid_cwb_5  age_dose_1  age_cat_dose_1  f_state_final  region_dose_1  age_booster  age_cat_booster  b_state_final  region_booster
+-----  ---------  ----------  --------------  -------------  -------------  -----------  ---------------  -------------  --------------
+    1  B0001              64               0  NY                         0           64                0  NY                          0
+    2  B0002              67               1  CA                         3           67                1  CA                          3
+    3  B0003              72               2  TX                         2           73                2  TX                          2
+    4  B0004              77               3  IL                         1            .                0                              .
+    5  B0005              82               4  MA                         0           83                4  MA                          0
+    6  B0006              88               5  WA                         3           88                5  WA                          3
+    7  B0008               .               0                             .           69                1  OH                          1
+
